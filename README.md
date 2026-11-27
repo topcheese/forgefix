@@ -7,7 +7,7 @@
 ![ForgeFix — It does what it says on the tin](assets/dashboard.png)
 
 ---
-
+******* AI-Slop I never completed ************* 
 ## Why ForgeFix?
 
 - **Traceability built in.** Every commit is auto-tagged with its spec ID (`feat: [SPEC-1741712345] implement the thing`). The local ledger maps specs to commits and remote issues.
